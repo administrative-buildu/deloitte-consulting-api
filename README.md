@@ -4,10 +4,9 @@ This is your starting codebase for the Deloitte backend track on BuildU.
 It's a small ASP.NET Core API with three known gaps — each one matches a
 real BuildU ticket.
 
-> **Before relying on this repo:** this code was written directly, not
-> generated from a compiled build (no .NET SDK was available where it was
-> created). Run `dotnet build` locally first and fix anything that doesn't
-> compile before treating it as a working starting point.
+> **Verified:** `dotnet build` compiles cleanly and `dotnet test` (from
+> `Tests/`) runs all three tests in `CartServiceTests` — one passes, and the
+> two described below fail on purpose against the unfixed starter code.
 
 ## Running it locally
 ```bash

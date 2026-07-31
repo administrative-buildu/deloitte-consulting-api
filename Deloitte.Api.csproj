@@ -7,4 +7,11 @@
     <RootNamespace>Deloitte.Api</RootNamespace>
   </PropertyGroup>
 
+  <!-- Tests/ has its own project (Tests/Deloitte.Api.Tests.csproj) — without this,
+       the default SDK-style glob also pulls Tests/*.cs into this project, which
+       fails to compile since this project doesn't (and shouldn't) reference xunit. -->
+  <ItemGroup>
+    <Compile Remove="Tests/**/*.cs" />
+  </ItemGroup>
+
 </Project>
